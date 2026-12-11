@@ -1,10 +1,8 @@
 <div align="center">
 
-<img src="assets/avatar.png" width="120" alt="Avatar da Náthally" />
+<img src="https://nathallydev.github.io/Portfolio/assets/favicon.png" width="120" alt="Avatar da Náthally" />
 
 # Olá, eu sou a Náthally 🍒
-
-
 
 **Desenvolvedora de software · Engenharia Elétrica (IFG) · Ciência da Computação (UNIALFA)**
 
@@ -12,12 +10,20 @@
 
 <br/>
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-nathallydev.github.io-B55A2E?style=for-the-badge&logo=githubpages&logoColor=white)]([https://nathallydev.github.io](https://nathallydev.github.io/Portfolio/))
-[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-8A3A1C?style=for-the-badge&logo=readthedocs&logoColor=white)]([https://nathallydev.github.io/assets/curriculo-nathally-lima-arruda.pdf](https://nathallydev.github.io/Portfolio/assets/curriculo-nathally-lima-arruda.pdf))
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-nathallydev.github.io%2FPortfolio-B55A2E?style=for-the-badge&logo=githubpages&logoColor=white)](https://nathallydev.github.io/Portfolio/)
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-8A3A1C?style=for-the-badge&logo=readthedocs&logoColor=white)](https://nathallydev.github.io/Portfolio/assets/curriculo-nathally-lima-arruda.pdf)
 
 </div>
 
 ---
+
+### Sobre mim
+
+- 💼 **Assistente de Software** na Partnner Automação Industrial — backend com **Node.js** e **Docker** e programação **Ladder** para monitoramento de armazéns
+- 🔬 **Pesquisadora no IFG** — aplicativo Android com IA para detectar hotspots em painéis solares e termografia infravermelha em instalações elétricas
+- 🤖 Ensinei robótica com **Arduino** para meninas de escolas públicas no projeto **Steam4 Girls**
+- 🧩 Faço projetos **freelancer**: apps Android e sites institucionais
+- 🌎 Português nativo · Inglês intermediário · Espanhol e Japonês básico
 
 ### Tecnologias
 
@@ -74,7 +80,7 @@
 
 Software developer studying **Electrical Engineering** (IFG) and **Computer Science** (UNIALFA) in Goiânia, Brazil.
 I work as a **Software Assistant** at Partnner Automação Industrial (Node.js, Docker, Ladder), research **AI and thermography applied to solar and electrical systems** at IFG, taught robotics to public school girls in **Steam4 Girls**, and build Android apps and websites as a **freelancer**.
-👉 See everything at **[nathallydev.github.io](https://nathallydev.github.io)** · [Résumé (PDF)](https://nathallydev.github.io/assets/resume-nathally-lima-arruda.pdf)
+👉 See everything at **[nathallydev.github.io/Portfolio](https://nathallydev.github.io/Portfolio/)** · [Résumé (PDF)](https://nathallydev.github.io/Portfolio/assets/resume-nathally-lima-arruda.pdf)
 
 ---
 
