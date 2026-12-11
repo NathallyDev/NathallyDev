@@ -1,7 +1,3 @@
-<div align="center">
-
-<img src="https://nathallydev.github.io/Portfolio/assets/favicon.png" width="120" alt="Avatar da Náthally" />
-
 # Olá, eu sou a Náthally 🍒
 
 **Desenvolvedora de software · Engenharia Elétrica (IFG) · Ciência da Computação (UNIALFA)**
