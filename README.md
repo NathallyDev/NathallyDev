@@ -4,6 +4,8 @@
 
 # Olá, eu sou a Náthally 🍒
 
+
+
 **Desenvolvedora de software · Engenharia Elétrica (IFG) · Ciência da Computação (UNIALFA)**
 
 <sub>🇧🇷 Goiânia – GO · <a href="#-in-english">🇺🇸 English below</a></sub>
@@ -16,14 +18,6 @@
 </div>
 
 ---
-
-### Sobre mim
-
-- 💼 **Assistente de Software** na Partnner Automação Industrial — backend com **Node.js** e **Docker** e programação **Ladder** para monitoramento de armazéns
-- 🔬 **Pesquisadora no IFG** — aplicativo Android com IA para detectar hotspots em painéis solares e termografia infravermelha em instalações elétricas
-- 🤖 Ensinei robótica com **Arduino** para meninas de escolas públicas no projeto **Steam4 Girls**
-- 🧩 Faço projetos **freelancer**: apps Android e sites institucionais
-- 🌎 Português nativo · Inglês intermediário · Espanhol e Japonês básico
 
 ### Tecnologias
 
