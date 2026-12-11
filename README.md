@@ -12,8 +12,8 @@
 
 <br/>
 
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-nathallydev.github.io-B55A2E?style=for-the-badge&logo=githubpages&logoColor=white)](https://nathallydev.github.io)
-[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-8A3A1C?style=for-the-badge&logo=readthedocs&logoColor=white)](https://nathallydev.github.io/assets/curriculo-nathally-lima-arruda.pdf)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-nathallydev.github.io-B55A2E?style=for-the-badge&logo=githubpages&logoColor=white)]([https://nathallydev.github.io](https://nathallydev.github.io/Portfolio/))
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-8A3A1C?style=for-the-badge&logo=readthedocs&logoColor=white)]([https://nathallydev.github.io/assets/curriculo-nathally-lima-arruda.pdf](https://nathallydev.github.io/Portfolio/assets/curriculo-nathally-lima-arruda.pdf))
 
 </div>
 
